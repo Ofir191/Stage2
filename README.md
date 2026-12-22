@@ -12,7 +12,7 @@ This repository implements Stage 2 of the assignment: generating intentional hal
 ## Structure
 ```
 data/
-  original/          # 10 pure original COCO images (exactly 2 objects)
+  before_selected/  # 10 before_selected
   hallucinated/      # 10 intentionally hallucinated images + banner-stamped versions
 results/
   before_after_comparison.csv
